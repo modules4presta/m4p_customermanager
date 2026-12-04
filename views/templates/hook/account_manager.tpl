@@ -10,18 +10,28 @@
     <article class="m4p-manager-box card">
         <div class="card-body">
             <h4 class="m4p-manager-box__title">{l s='Your account manager' d='Modules.M4pcustomermanager.Shop'}</h4>
-            <div class="m4p-manager-box__name">
-                {$m4p_manager.firstname|escape:'html':'UTF-8'} {$m4p_manager.lastname|escape:'html':'UTF-8'}
+            <div class="m4p-manager-box__person">
+                {if $m4p_manager.photo}
+                    <picture class="m4p-manager-box__photo">
+                        {foreach from=$m4p_manager.photo.formats key=format item=url}
+                            <source type="image/{$format|escape:'html':'UTF-8'}" srcset="{$url|escape:'html':'UTF-8'}">
+                        {/foreach}
+                        <img src="{$m4p_manager.photo.src|escape:'html':'UTF-8'}" alt="{$m4p_manager.name|escape:'html':'UTF-8'}" width="64" height="64" loading="lazy">
+                    </picture>
+                {elseif $m4p_icon_tpl}
+                    <span class="m4p-manager-box__photo m4p-manager-box__photo--empty">{include file=$m4p_icon_tpl icon='contact-round' icon_size=28}</span>
+                {/if}
+                <div class="m4p-manager-box__name">{$m4p_manager.name|escape:'html':'UTF-8'}</div>
             </div>
             <ul class="m4p-manager-box__contact">
                 <li>
-                    <i class="material-icons">email</i>
+                    {if $m4p_icon_tpl}{include file=$m4p_icon_tpl icon='mail' icon_size=18}{/if}
                     <a href="mailto:{$m4p_manager.email|escape:'html':'UTF-8'}">{$m4p_manager.email|escape:'html':'UTF-8'}</a>
                 </li>
                 {if $m4p_manager.phone}
                     <li>
-                        <i class="material-icons">phone</i>
-                        <a href="tel:{$m4p_manager.phone|escape:'html':'UTF-8'}">{$m4p_manager.phone|escape:'html':'UTF-8'}</a>
+                        {if $m4p_icon_tpl}{include file=$m4p_icon_tpl icon='phone' icon_size=18}{/if}
+                        <a href="tel:{$m4p_manager.phone|replace:' ':''|escape:'html':'UTF-8'}">{$m4p_manager.phone|escape:'html':'UTF-8'}</a>
                     </li>
                 {/if}
             </ul>
@@ -30,6 +40,7 @@
                 <p class="m4p-manager-box__note">{$m4p_note|escape:'html':'UTF-8'|nl2br nofilter}</p>
             {/if}
 
+            {if $m4p_show_messages}
             <div class="m4p-manager-box__thread">
                 <h5>{l s='Messages' d='Modules.M4pcustomermanager.Shop'}</h5>
 
@@ -43,7 +54,7 @@
                                     {else}
                                         {$m.author|escape:'html':'UTF-8'}
                                     {/if}
-                                    · {$m.date_add|escape:'html':'UTF-8'}
+                                    – {$m.date_add|escape:'html':'UTF-8'}
                                 </span>
                                 <span class="m4p-thread__text">{$m.message|escape:'html':'UTF-8'|nl2br nofilter}</span>
                             </li>
@@ -62,6 +73,7 @@
                     </button>
                 </form>
             </div>
+            {/if}
         </div>
     </article>
 {/if}

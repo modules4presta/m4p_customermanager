@@ -8,7 +8,7 @@
       </trans-unit>
       <trans-unit id="2006fd643f079d8af8f61b27b8a21888">
         <source>Write something before sending.</source>
-        <target>Napisz coś przed wysłaniem.</target>
+        <target>Wpisz treść wiadomości.</target>
       </trans-unit>
       <trans-unit id="759f023d3a02250b2413a3dc53fffa10">
         <source>Your account manager</source>
@@ -37,6 +37,30 @@
       <trans-unit id="3a130ea1168521914a5af9760871a55e">
         <source>Account manager:</source>
         <target>Opiekun:</target>
+      </trans-unit>
+      <trans-unit id="a388722e32941c3cdca20d539dcd4c72">
+        <source>Messages with your account manager</source>
+        <target state="final">Wiadomości z opiekunem</target>
+      </trans-unit>
+      <trans-unit id="8aa197935e584708be91f6f5577c1963">
+        <source>Shorten the message to %max% characters.</source>
+        <target state="final">Skróć wiadomość do %max% znaków.</target>
+      </trans-unit>
+      <trans-unit id="4e9de0f0755da24332bc4a92f5765d83">
+        <source>The message could not be sent. Try again in a moment.</source>
+        <target state="final">Nie udało się wysłać wiadomości. Spróbuj za chwilę.</target>
+      </trans-unit>
+      <trans-unit id="38ac295c43639e6f8ee758d09ae0f219">
+        <source>Message sent. Your account manager will reply here.</source>
+        <target state="final">Wiadomość wysłana. Opiekun odpowie w tym miejscu.</target>
+      </trans-unit>
+      <trans-unit id="eb403af0e24e2e8b116eaeb5a6a3ba35">
+        <source>Your account manager replied</source>
+        <target state="final">Odpowiedź Twojego opiekuna</target>
+      </trans-unit>
+      <trans-unit id="b55a2d6e1009d3881156a3495dd26de5">
+        <source>New message</source>
+        <target state="final">Nowa wiadomość</target>
       </trans-unit>
     </body>
   </file>

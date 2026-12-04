@@ -14,10 +14,6 @@
         <source>no account manager</source>
         <target>no account manager</target>
       </trans-unit>
-      <trans-unit id="bd50dfc5a27a1f9ba630eeb40119a50d">
-        <source>The employee looking after this customer. Their phone number is set in the module configuration.</source>
-        <target>The employee looking after this customer. Their phone number is set in the module configuration.</target>
-      </trans-unit>
       <trans-unit id="b01638021aac977200ea6a01196ba2d1">
         <source>Note for the customer</source>
         <target>Note for the customer</target>
@@ -29,18 +25,6 @@
       <trans-unit id="de753870d24b7540a1004817729a437f">
         <source>Search by manager</source>
         <target>Search by manager</target>
-      </trans-unit>
-      <trans-unit id="bdea3bc8afceca6bf9092928adad80c9">
-        <source>Phone numbers saved.</source>
-        <target>Phone numbers saved.</target>
-      </trans-unit>
-      <trans-unit id="724f90b78745fd0e43612270cf4bcfd2">
-        <source>Account manager phone numbers</source>
-        <target>Account manager phone numbers</target>
-      </trans-unit>
-      <trans-unit id="e1a8a1e0a8536b4b125b58223397bc5b">
-        <source>PrestaShop has no phone field for employees, so it is set here and shown on the account of the customer they look after.</source>
-        <target>PrestaShop has no phone field for employees, so it is set here and shown on the account of the customer they look after.</target>
       </trans-unit>
       <trans-unit id="c9cc8cce247e49bae79f15173ce97354">
         <source>Save</source>
@@ -77,6 +61,110 @@
       <trans-unit id="94966d90747b97d1f0f206c98a8b1ac3">
         <source>Send</source>
         <target>Send</target>
+      </trans-unit>
+      <trans-unit id="ddd1d777a576968ffb700a4f3765db26">
+        <source>The employee looking after this customer. Their phone, e-mail and photo are set in the module configuration. Without a choice the customer sees the default manager.</source>
+        <target>The employee looking after this customer. Their phone, e-mail and photo are set in the module configuration. Without a choice the customer sees the default manager.</target>
+      </trans-unit>
+      <trans-unit id="9a7e58ee13cb727cb7c4acc68f4cafe5">
+        <source>Settings saved.</source>
+        <target>Settings saved.</target>
+      </trans-unit>
+      <trans-unit id="f18f29106248d85adab63d88061775e1">
+        <source>The contact e-mail of %name% is not a valid address. Correct it or leave the field empty.</source>
+        <target>The contact e-mail of %name% is not a valid address. Correct it or leave the field empty.</target>
+      </trans-unit>
+      <trans-unit id="9a7b6012bb9ec12aaaf33ff9acd448b6">
+        <source>The photo of %name% was not saved. Choose a JPG, PNG or WEBP file up to 8 MB.</source>
+        <target>The photo of %name% was not saved. Choose a JPG, PNG or WEBP file up to 8 MB.</target>
+      </trans-unit>
+      <trans-unit id="e6f17c8d8c7f2aac7e72c32b1e9caf2e">
+        <source>None – customers without a manager see nothing</source>
+        <target>None – customers without a manager see nothing</target>
+      </trans-unit>
+      <trans-unit id="b9987a246a537f4fe86f1f2e3d10dbdb">
+        <source>Display</source>
+        <target>Display</target>
+      </trans-unit>
+      <trans-unit id="8fde0cf77b9b0d4bb7eef26750887092">
+        <source>Default account manager</source>
+        <target>Default account manager</target>
+      </trans-unit>
+      <trans-unit id="1701598165430c64c9016d1559bf60ae">
+        <source>Shown to customers who have no manager chosen in their customer form.</source>
+        <target>Shown to customers who have no manager chosen in their customer form.</target>
+      </trans-unit>
+      <trans-unit id="fcf7dcdbc13114c1255ac35d07fb90be">
+        <source>Manager in the top bar</source>
+        <target>Manager in the top bar</target>
+      </trans-unit>
+      <trans-unit id="ef4e0a06ae3a16c6962b6ccbadf307aa">
+        <source>Name, phone and e-mail of the manager at the top of every page for a signed-in customer.</source>
+        <target>Name, phone and e-mail of the manager at the top of every page for a signed-in customer.</target>
+      </trans-unit>
+      <trans-unit id="41de6d6cfb8953c021bbe4ba0701c8a1">
+        <source>Messages</source>
+        <target>Messages</target>
+      </trans-unit>
+      <trans-unit id="00af0e93815f5b2677a03c0fd10c6e80">
+        <source>The customer writes to the manager from their account, the employee answers on the customer page. Turned off, both sides see no messages.</source>
+        <target>The customer writes to the manager from their account, the employee answers on the customer page. Turned off, both sides see no messages.</target>
+      </trans-unit>
+      <trans-unit id="bcc254b55c4a1babdf1dcb82c207506b">
+        <source>Phone</source>
+        <target>Phone</target>
+      </trans-unit>
+      <trans-unit id="160e34ff402675f69e87efc21d95752a">
+        <source>Contact e-mail</source>
+        <target>Contact e-mail</target>
+      </trans-unit>
+      <trans-unit id="87bd4120155e0fd78228acffc98eb821">
+        <source>Empty: the customer sees the login e-mail %email%.</source>
+        <target>Empty: the customer sees the login e-mail %email%.</target>
+      </trans-unit>
+      <trans-unit id="c03d53b70feba4ea842510abecd6c45e">
+        <source>Photo</source>
+        <target>Photo</target>
+      </trans-unit>
+      <trans-unit id="7b3f9ce32b585e7bc68042728c07b50c">
+        <source>JPG, PNG or WEBP up to 8 MB, a square portrait. Without a photo the customer sees an icon.</source>
+        <target>JPG, PNG or WEBP up to 8 MB, a square portrait. Without a photo the customer sees an icon.</target>
+      </trans-unit>
+      <trans-unit id="c69900f73099ff53b54d757f6eb47748">
+        <source>Remove the photo</source>
+        <target>Remove the photo</target>
+      </trans-unit>
+      <trans-unit id="3d66dca4e076e64237d508314684f8f6">
+        <source>Account managers</source>
+        <target>Account managers</target>
+      </trans-unit>
+      <trans-unit id="a6c3ffceccdf2a864e045f62674ca3c9">
+        <source>Contact details the customer sees next to the name of their manager. Phone and photo are left out when empty.</source>
+        <target>Contact details the customer sees next to the name of their manager. Phone and photo are left out when empty.</target>
+      </trans-unit>
+      <trans-unit id="0b52afc3b459c3c0f12d8555106492c8">
+        <source>E-mail about new messages</source>
+        <target state="final">E-mail about new messages</target>
+      </trans-unit>
+      <trans-unit id="cc697d58d74fc30915dd57d965339a69">
+        <source>The manager gets an e-mail when the customer writes, the customer when the manager replies.</source>
+        <target state="final">The manager gets an e-mail when the customer writes, the customer when the manager replies.</target>
+      </trans-unit>
+      <trans-unit id="291758a9efaa2e6359a38c1cd4373b42">
+        <source>Answer on the customer page in the back office (Customers).</source>
+        <target state="final">Answer on the customer page in the back office (Customers).</target>
+      </trans-unit>
+      <trans-unit id="578f38c5d84428e89a52e6ba9b31d33d">
+        <source>New message from %name%</source>
+        <target state="final">New message from %name%</target>
+      </trans-unit>
+      <trans-unit id="8aa197935e584708be91f6f5577c1963">
+        <source>Shorten the message to %max% characters.</source>
+        <target state="final">Shorten the message to %max% characters.</target>
+      </trans-unit>
+      <trans-unit id="f08d50397194b8e1679b11fd16f60ebc">
+        <source>New messages</source>
+        <target state="final">New messages</target>
       </trans-unit>
     </body>
   </file>

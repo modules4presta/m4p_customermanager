@@ -1,0 +1,9 @@
+Nowa wiadomość od klienta
+
+{customer_name}, {company} ({customer_email}) pisze:
+
+{message}
+
+{admin_hint} Odpowiedź na ten e-mail trafi do klienta.
+
+{shop_url}
