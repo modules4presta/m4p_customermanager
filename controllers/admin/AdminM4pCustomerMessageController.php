@@ -54,7 +54,14 @@ class AdminM4pCustomerMessageController extends ModuleAdminController
                 return false;
             }
 
-            $this->module->addMessage($idCustomer, (int) $this->context->employee->id, $message, false);
+            if (Tools::strlen(trim($message)) > M4p_CustomerManager::MESSAGE_MAX_LENGTH) {
+                $this->errors[] = $this->trans('Shorten the message to %max% characters.', ['%max%' => M4p_CustomerManager::MESSAGE_MAX_LENGTH], 'Modules.M4pcustomermanager.Admin');
+
+                return false;
+            }
+            if ($this->module->addMessage($idCustomer, (int) $this->context->employee->id, $message, false)) {
+                $this->module->notifyCustomer(new Customer($idCustomer), $this->context->employee, trim($message));
+            }
         }
 
         Tools::redirectAdmin(

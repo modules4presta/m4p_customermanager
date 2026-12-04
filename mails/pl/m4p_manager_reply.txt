@@ -1,0 +1,9 @@
+Odpowiedź Twojego opiekuna
+
+{manager_name} odpowiada na Twoją wiadomość:
+
+{message}
+
+Rozmowa w koncie: {chat_url}
+
+{shop_url}

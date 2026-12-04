@@ -6,21 +6,25 @@
  * @license   https://opensource.org/licenses/MIT MIT License
  */
 
-.m4p-manager-box { margin-bottom: 1rem; border: 1px solid #e0e4ea; border-radius: 8px; }
+.m4p-manager-box { margin-bottom: 1rem; border: 1px solid var(--border, #e0e4ea); border-radius: var(--r-lg, 8px); }
 .m4p-manager-box__title { margin: 0 0 .5rem; font-size: 1rem; font-weight: 700; }
-.m4p-manager-box__name { font-weight: 600; margin-bottom: .4rem; }
+.m4p-manager-box__person { display: flex; align-items: center; gap: .75rem; margin-bottom: .4rem; }
+.m4p-manager-box__photo { flex: 0 0 64px; width: 64px; height: 64px; border-radius: 50%; overflow: hidden; }
+.m4p-manager-box__photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.m4p-manager-box__photo--empty { display: inline-flex; align-items: center; justify-content: center; background: var(--accent-wash, #f6f8fa); color: var(--accent, currentColor); }
+.m4p-manager-box__name { font-weight: 600; }
 .m4p-manager-box__contact { list-style: none; margin: 0; padding: 0; }
-.m4p-manager-box__contact li { display: flex; align-items: center; gap: .4rem; padding: .15rem 0; }
-.m4p-manager-box__contact i.material-icons { font-size: 18px; color: #264d8c; }
+.m4p-manager-box__contact li { display: flex; align-items: center; gap: .4rem; padding: .15rem 0; overflow-wrap: anywhere; }
+.m4p-manager-box__contact .m4p-icon { flex: none; color: var(--accent, currentColor); }
 
 /* Compact account-manager bar in the top menu */
-.m4p-manager-nav { display: inline-flex; align-items: center; gap: .35rem; font-size: .85rem; color: #444; line-height: 1.2; }
-.m4p-manager-nav > i.material-icons { font-size: 18px; color: #264d8c; }
-.m4p-manager-nav__label { color: #888; }
+.m4p-manager-nav { display: inline-flex; align-items: center; gap: .35rem; font-size: .85rem; color: var(--text-2, #444); line-height: 1.2; }
+.m4p-manager-nav > .m4p-icon { flex: none; color: var(--accent, currentColor); }
+.m4p-manager-nav__label { color: var(--text-3, #888); }
 .m4p-manager-nav__name { font-weight: 600; }
-.m4p-manager-nav__link { color: #264d8c; text-decoration: none; }
+.m4p-manager-nav__link { color: var(--accent, inherit); text-decoration: none; }
 .m4p-manager-nav__link:hover { text-decoration: underline; }
-.m4p-manager-nav__mail i.material-icons { font-size: 16px; }
+.m4p-manager-nav__mail { display: inline-flex; }
 @media (max-width: 767px) {
     .m4p-manager-nav__label { display: none; }
 }
@@ -28,8 +32,8 @@
 .m4p-manager-box__note {
     margin: .75rem 0 0;
     padding: .6rem .8rem;
-    background: #f6f8fa;
-    border-left: 3px solid #2e9c4d;
+    background: var(--surface-muted, #f6f8fa);
+    border-left: 3px solid var(--success, #2e9c4d);
     font-size: .95rem;
 }
 
@@ -46,21 +50,21 @@
 .m4p-thread__item {
     padding: .5rem .7rem;
     margin-bottom: .4rem;
-    background: #f6f8fa;
-    border-radius: 6px;
+    background: var(--surface-muted, #f6f8fa);
+    border-radius: var(--r-md, 6px);
 }
 
-.m4p-thread__item--mine { background: #e8f3ec; }
+.m4p-thread__item--mine { background: var(--success-bg, #e8f3ec); }
 
 .m4p-thread__meta {
     display: block;
     font-size: .8rem;
-    color: #777;
+    color: var(--text-3, #777);
     margin-bottom: .2rem;
 }
 
 .m4p-thread__text { display: block; }
 
-.m4p-thread__empty { color: #777; font-size: .9rem; }
+.m4p-thread__empty { color: var(--text-3, #777); font-size: .9rem; }
 
 .m4p-thread__form textarea { margin-bottom: .5rem; }

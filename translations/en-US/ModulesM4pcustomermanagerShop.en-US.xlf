@@ -38,6 +38,30 @@
         <source>Account manager:</source>
         <target>Account manager:</target>
       </trans-unit>
+      <trans-unit id="a388722e32941c3cdca20d539dcd4c72">
+        <source>Messages with your account manager</source>
+        <target state="final">Messages with your account manager</target>
+      </trans-unit>
+      <trans-unit id="8aa197935e584708be91f6f5577c1963">
+        <source>Shorten the message to %max% characters.</source>
+        <target state="final">Shorten the message to %max% characters.</target>
+      </trans-unit>
+      <trans-unit id="4e9de0f0755da24332bc4a92f5765d83">
+        <source>The message could not be sent. Try again in a moment.</source>
+        <target state="final">The message could not be sent. Try again in a moment.</target>
+      </trans-unit>
+      <trans-unit id="38ac295c43639e6f8ee758d09ae0f219">
+        <source>Message sent. Your account manager will reply here.</source>
+        <target state="final">Message sent. Your account manager will reply here.</target>
+      </trans-unit>
+      <trans-unit id="eb403af0e24e2e8b116eaeb5a6a3ba35">
+        <source>Your account manager replied</source>
+        <target state="final">Your account manager replied</target>
+      </trans-unit>
+      <trans-unit id="b55a2d6e1009d3881156a3495dd26de5">
+        <source>New message</source>
+        <target state="final">New message</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>

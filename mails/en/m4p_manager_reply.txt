@@ -1,0 +1,9 @@
+Your account manager replied
+
+{manager_name} replies to your message:
+
+{message}
+
+The conversation in your account: {chat_url}
+
+{shop_url}
