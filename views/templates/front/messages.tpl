@@ -26,7 +26,7 @@
       {foreach from=$m4p_messages item=m}
         <li class="m4p-thread__item{if $m.from_customer} m4p-thread__item--mine{/if}">
           <span class="m4p-thread__meta">{if $m.from_customer}{l s='You' d='Modules.M4pcustomermanager.Shop'}{else}{$m.author|escape:'html':'UTF-8'}{/if} – {$m.date_add|escape:'html':'UTF-8'}</span>
-          <span class="m4p-thread__text">{$m.message|escape:'html':'UTF-8'|nl2br nofilter}</span>
+          <span class="m4p-thread__text">{$m.message|htmlspecialchars|nl2br nofilter}</span>
         </li>
       {/foreach}
     </ol>

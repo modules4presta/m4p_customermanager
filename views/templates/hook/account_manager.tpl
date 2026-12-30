@@ -37,7 +37,7 @@
             </ul>
 
             {if $m4p_note}
-                <p class="m4p-manager-box__note">{$m4p_note|escape:'html':'UTF-8'|nl2br nofilter}</p>
+                <p class="m4p-manager-box__note">{$m4p_note|htmlspecialchars|nl2br nofilter}</p>
             {/if}
 
             {if $m4p_show_messages}
@@ -56,7 +56,7 @@
                                     {/if}
                                     – {$m.date_add|escape:'html':'UTF-8'}
                                 </span>
-                                <span class="m4p-thread__text">{$m.message|escape:'html':'UTF-8'|nl2br nofilter}</span>
+                                <span class="m4p-thread__text">{$m.message|htmlspecialchars|nl2br nofilter}</span>
                             </li>
                         {/foreach}
                     </ul>

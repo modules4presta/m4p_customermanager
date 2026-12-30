@@ -38,7 +38,7 @@ class M4p_CustomerManager extends Module
     {
         $this->name = 'm4p_customermanager';
         $this->tab = 'administration';
-        $this->version = '3.0.0';
+        $this->version = '3.0.1';
         $this->author = 'Modules4Presta';
         $this->need_instance = 0;
         $this->bootstrap = true;
